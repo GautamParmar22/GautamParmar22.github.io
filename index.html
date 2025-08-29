@@ -1,25 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Gautam Parmar — Portfolio</title>
   <style>
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:900px;margin:0 auto;padding:40px;line-height:1.6}
-    header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-    nav a{margin-right:12px;text-decoration:none}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-    .card{border:1px solid #eee;border-radius:12px;padding:16px}
-    footer{margin-top:40px;font-size:.9rem;opacity:.7}
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px;
+      line-height: 1.6
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    nav a {
+      margin-right: 12px;
+      text-decoration: none
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px
+    }
+
+    .card {
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 16px
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: .9rem;
+      opacity: .7
+    }
   </style>
 </head>
+
 <body>
   <header>
     <h1>Hi, I'm <span style="white-space:nowrap;">Gautam Parmar</span> 👋</h1>
     <nav>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
-      <a href="mailto:you@example.com">Contact</a>
+      <a href="mailto:gp.parmar1999@gmail.com">Contact</a>
     </nav>
   </header>
 
@@ -28,21 +62,55 @@
   <h2 id="projects">Projects</h2>
   <div class="grid">
     <div class="card">
-      <h3>Project One</h3>
-      <p>Short description of what it does and why it’s cool.</p>
-      <p><a href="https://github.com/GautamParmar22">Code →</a></p>
+      <h3> SauratraNiRasdhara</h3>
+      <p> SauratraNiRasdhara:
+        This site is mainly type of e-commerce website for
+        gaushala.Using this site different gaushala can register that's users, cows,manage gaushala store, collection
+        donation etc.
+        Developed the entire administration panel in Laravel and built backend APIs for the Android app
+        Result:
+        Complete this site in 3 months admin panel and Backend
+        APIs.
+      </p>
+      <p><a href="https://saurashtranirasdhara.com/">Link →</a></p>
     </div>
     <div class="card">
-      <h3>Project Two</h3>
-      <p>Another quick blurb highlighting tech stack or result.</p>
-      <p><a href="#">Live Demo →</a></p>
+      <h3>Moon HRM</h3>
+      <p>Moon HRM (Product)
+        Description: Moon HRM is an employee management system designed for companies to track biometric
+        attendance, leaves, and project reports efficiently.
+        My Contributions:
+        Developed and optimized backend APIs for real-time data synchronization.
+        Implemented cron jobs for automated attendance tracking and payroll processing.
+        Improved API response time by 30%, enhancing system performance.
+        Tech Stack: Laravel, PHP, MySQL, GraphQL, Cron Jobs, API Development.
+      </p>
+      <p><a href="https://hrm.moonapps.xyz/#/register?
+        utm_source=moonapps-website&utm_medium=moonhrm
+       page">Live →</a></p>
+    </div>
+    <div class="card">
+      <h3>Parex Bridge Admin Panels</h3>
+      <p>Description: Parex Bridge integrates accounting software (QuickBooks, Xero) with e-commerce platforms,
+        simplifying financial management.
+        My Contributions:
+        Developed API integrations for seamless communication between e-commerce platforms and accounting
+        software administration panel.
+        Managed and optimized cron jobs to automate data synchronization.
+        Maintained GraphQL Scratchpad for structured data queries.
+        Migrated all admin panels from older versions to Laravel 11 for improved performance and maintainability.
+        Tech Stack: PHP (Laravel), GraphQL, API Development, Cron Jobs, E-commerce.
+      </p>
+      <p><a href="https://www.parextech.com/quickbooks">Live →</a></p>
     </div>
   </div>
 
   <h2 id="about">About</h2>
   <p>I build web apps with Laravel and modern PHP. Open to collaborations and freelance work.</p>
 
-  <footer>© <span id="y"></span> Gautam Parmar · <a href="https://github.com/GautamParmar22" target="_blank">GitHub</a> · <a href="#" target="_blank">LinkedIn</a></footer>
+  <footer>© <span id="y"></span> Gautam Parmar · <a href="https://github.com/GautamParmar22" target="_blank">GitHub</a>
+    · <a href="https://in.linkedin.com/in/gautam-parmar-61a963203" target="_blank">LinkedIn</a></footer>
   <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
 </body>
+
 </html>
