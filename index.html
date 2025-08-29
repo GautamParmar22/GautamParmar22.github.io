@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gautam Parmar — Portfolio</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;max-width:900px;margin:0 auto;padding:40px;line-height:1.6}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    nav a{margin-right:12px;text-decoration:none}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .card{border:1px solid #eee;border-radius:12px;padding:16px}
+    footer{margin-top:40px;font-size:.9rem;opacity:.7}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm <span style="white-space:nowrap;">Gautam Parmar</span> 👋</h1>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="mailto:you@example.com">Contact</a>
+    </nav>
+  </header>
+
+  <p>Laravel Developer | PHP Enthusiast | Love building useful tools.</p>
+
+  <h2 id="projects">Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Project One</h3>
+      <p>Short description of what it does and why it’s cool.</p>
+      <p><a href="https://github.com/GautamParmar22">Code →</a></p>
+    </div>
+    <div class="card">
+      <h3>Project Two</h3>
+      <p>Another quick blurb highlighting tech stack or result.</p>
+      <p><a href="#">Live Demo →</a></p>
+    </div>
+  </div>
+
+  <h2 id="about">About</h2>
+  <p>I build web apps with Laravel and modern PHP. Open to collaborations and freelance work.</p>
+
+  <footer>© <span id="y"></span> Gautam Parmar · <a href="https://github.com/GautamParmar22" target="_blank">GitHub</a> · <a href="#" target="_blank">LinkedIn</a></footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
